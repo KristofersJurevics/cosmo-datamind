@@ -93,7 +93,7 @@ The six-table sample is in [examples/sample_db.sql](examples/sample_db.sql); the
 No clone needed:
 
 ```bash
-docker run --rm -p 127.0.0.1:8092:8092 ghcr.io/cosmoplat-opensource/cosmo-datamind:latest
+docker run --rm --pull always -p 127.0.0.1:8092:8092 ghcr.io/cosmoplat-opensource/cosmo-datamind:latest
 ```
 
 To keep what you build when the container is recreated, use the repository's [docker-compose.yml](docker-compose.yml): `docker compose up -d`.
